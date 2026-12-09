@@ -28,7 +28,7 @@ Cuando leas esto al o mejor estes ya con prisas porque se te izo tarde, o ya lo 
 
 Con mucho amor y cariño
 Un gatito que conoces bien....`,
-      foto: ""
+      foto: "furi.jpg"
     },
     2: {
       titulo: "Día 2",
