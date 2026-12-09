@@ -19,8 +19,15 @@ Este diciembre me gustaría decirle varias palabras: 25 puertitas, 25 sorpresas 
 
   dias: {
     1: {
-      titulo: "Día 1",
-      mensaje: ``,
+      titulo: "Día 1: Invierno",
+      mensaje: `Empieza diciembre y empieza lo bonito: 25 días de sorpresas chiquitas, una para ti cada mañana.
+Quizás siempre lo supiste, mi estación favorita de cada año es el invierno, me sale gustar la ropa de invierno, aunque me esté congoleando los dedos jiiji, Gracias por tantas cosas, aunque luego piense que no, pero eres alguien muy importante para mi vida.......
+
+Y te amo mucho......  aunque ya no la vea, sigo acordándome de tu aroma, de la suavidad de tus manos, y de esa suavidad de tu rostro.... 
+Cuando leas esto al o mejor estes ya con prisas porque se te izo tarde, o ya lo leíste en la tarde después de la escuela, échele muchas ganas mi niña bonita, eres tan maravillosa y tan increíble, nunca dudes de ti….
+
+Con mucho amor y cariño
+Un gatito que conoces bien....`,
       foto: ""
     },
     2: {
