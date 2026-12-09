@@ -1,0 +1,1 @@
+Pon aquí las fotos de cada día (por ejemplo dia1.jpg, dia2.jpg). Minúsculas, sin espacios ni acentos. Luego escribe el nombre en datos.js.
