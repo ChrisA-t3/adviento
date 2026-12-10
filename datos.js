@@ -258,7 +258,7 @@ estoy esperando a que vuelvas
 
 No puedo evitarlo, trato de distraerme, pero algo de ti me acompaña a donde sea que valla, no quiero obligarte, después de todo siempre fuiste libre.... pero me cuesta, cada que enciendo la computadora y verte en fondo de pantalla, cada que salgo hacia la escuela y recuerdo que cuando tenía frio quería estar brazado contigo, cada gota de sangre que sale de mí, no es fácil vivir sin ti...... :( es horrible ese sentimiento de llorar cada noche del año y levantarte a fingir ser alguien quien no eres.... es horrible ver el plato de comida enfriarse poco a poco y no tener ganas de comer...... pero si mi ausencia te da esa felicidad que persigues estoy intentando apoyarte en lo que me pides :(
 Solo me gustaría saber cómo hiciste para dejar de amarme......... `,
-      foto: "amo.jpg"
+      foto: "Screenshot 2026-12-09 180417.png"
     },
     9: {
       titulo: "Día 9",
