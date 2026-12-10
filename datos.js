@@ -236,9 +236,12 @@ Cada día se sinte más gris más opaco, y cada día empiezo a sentirme más dé
       mensaje: `Siete vidas tendría poco: contigo, una sola vida bien vivida me basta y me sobra.
 
 Perdón si no se soltarte, perdón si ya me convertí en un dolor de cabeza, es solo que no he dejado de amarte…. 
+
+
+
 Lo intento te juro que lo intento, 
 quiero dejar de amarte,
- como tu has hecho conmigo
+como tu has hecho conmigo
 
 cada día trato 
 de no echarte de menos 
